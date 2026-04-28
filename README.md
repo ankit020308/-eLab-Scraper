@@ -1,13 +1,13 @@
-# eLab Scraper 🧪
+# eLab Scraper 
 
 A Python-based web scraper for SRM's eLab platform that automatically extracts and compiles your solved programming questions into a comprehensive PDF report.
 
 ## Features
 
-- 🔐 **Automated Authentication** — Logs in using your eLab credentials securely
-- 🌳 **Recursive Tree Traversal** — Navigates the nested "flare" question tree structure
-- 📋 **Question Extraction** — Collects all solved Level 2 & Level 3 problems
-- 📄 **PDF Report Generation** — Outputs a clean, formatted PDF of all solved questions
+-  **Automated Authentication** — Logs in using your eLab credentials securely
+-  **Recursive Tree Traversal** — Navigates the nested "flare" question tree structure
+-  **Question Extraction** — Collects all solved Level 2 & Level 3 problems
+-  **PDF Report Generation** — Outputs a clean, formatted PDF of all solved questions
 
 ## Requirements
 
